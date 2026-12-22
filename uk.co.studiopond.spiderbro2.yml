@@ -1,6 +1,6 @@
 app-id: uk.co.studiopond.spiderbro2
 runtime: org.freedesktop.Platform
-runtime-version: '25.08'
+runtime-version: '26.08'
 sdk: org.freedesktop.Sdk
 command: spiderbro2_linux
 finish-args:
@@ -26,6 +26,6 @@ modules:
       - install -D uk.co.studiopond.spiderbro2.metainfo.xml -t /app/share/metainfo/
     sources:
      - type: archive
-       url: https://github.com/pforpond/Spiderbro-2/releases/download/2.1/Spiderbro2-Flatpak.zip
-       sha256: faca10bdff7c496988f71ab152b4856871c24cc55edabcdd607ce1905d26f586
+       url: https://github.com/pforpond/Spiderbro-2/releases/download/2.2/Spiderbro2-Flatpak.zip
+       sha256: bd0ec0221c3a3e0460c03966bfbc86462fade413c9c44e137372d07cc0b9c905
        strip-components: 0
